@@ -6,7 +6,7 @@ A simple CLI tool for running vLLM inference with any model.
 Check that a model works with vllm by doing this:
 
 ```bash
-wget https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/vllm_inference.py && python vllm_inference.py --model "meta-llama/Llama-3.1-8B-Instruct"
+wget https://raw.githubusercontent.com/gealgo/checkvllm/main/vllm_inference.py && python vllm_inference.py --model "meta-llama/Llama-3.1-8B-Instruct"
 ```
 
 Assumes that `vllm` is installed.
